@@ -1,0 +1,12 @@
+{
+  "novaAtribuicao": {
+    "area": "CONSULTORIA",
+    "subarea": "ANALISTAS",
+    "colaborador": "Teste",
+    "tombo": "QA-PAM-002",
+    "tomboSecundario": "QA-PAM-003",
+    "modalidade": "Presencial",
+    "so": "WINDOWS 10 PRO",
+    "observacao": "Automacao QA - Pamela Maia"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "frontend-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação de testes E2E (Cypress + Cucumber/BDD) do sistema Inventário CTI - PGE-CE",
+  "scripts": {
+    "open": "cypress open",
+    "run": "cypress run",
+    "run:headless": "cypress run --headless",
+    "run:us01": "cypress run --spec \"e2e/us01-cadastro-atribuicoes/**/*.feature\"",
+    "run:us02": "cypress run --spec \"e2e/us02-editar-atribuicoes/**/*.feature\"",
+    "run:us03": "cypress run --spec \"e2e/us03-geracao-termos/**/*.feature\"",
+    "run:us04": "cypress run --spec \"e2e/us04-relatorio-movimentacao/**/*.feature\"",
+    "run:us05": "cypress run --spec \"e2e/us05-atribuicoes-por-area/**/*.feature\"",
+    "report": "marge cypress/reports/.jsons/*.json --reportDir cypress/reports/html --inline"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.1.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.2",
+    "cypress": "^13.17.0",
+    "esbuild": "^0.23.0",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": [
+      "e2e/**/*.step.js"
+    ]
+  }
+}

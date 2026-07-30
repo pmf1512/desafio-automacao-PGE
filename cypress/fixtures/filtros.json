@@ -1,0 +1,13 @@
+{
+  "relatorioMovimentacao": {
+    "area": "CONSULTORIA",
+    "periodoSemDadosInicio": "2000-01-01",
+    "periodoSemDadosFim": "2000-01-31"
+  },
+  "atribuicoesPorArea": {
+    "tipo": "Sintético",
+    "area": "CONSULTORIA",
+    "subarea": "ANALISTAS",
+    "areaSemAtribuicoes": "COAFI"
+  }
+}
